@@ -6,25 +6,55 @@
 <title>欢迎来到我的网站</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{min-height:100vh;display:grid;place-items:center;background:url('https://images.unsplash.com/photo-1655725767481-9340a604136b?w=1920') center/cover fixed #0a0a0a;color:#fff;font-family:-apple-system,BlinkMacSystemFont;transition:all 0.8s cubic-bezier(0.25,0.1,0.25,1)}
-.card{padding:3rem 4rem;background:rgba(20,20,20,0.35);backdrop-filter:blur(24px);border:1px solid rgba(255,255,255,0.15);border-radius:24px;text-align:center}
-h1{font-size:2.2rem;font-weight:600;letter-spacing:-0.03em;margin-bottom:0.5rem}
-.en{font-size:1rem;opacity:0.7;margin-bottom:2rem;display:block}
-.btn{padding:0.9rem 2.2rem;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.2);border-radius:12px;color:#fff;cursor:pointer;font-size:1rem;transition:transform 0.3s,background 0.3s}
-.btn:hover{transform:scale(1.05);background:rgba(255,255,255,0.2)}
-.gallery{margin-top:2rem;display:none;gap:1rem;flex-wrap:wrap;justify-content:center}
-.gallery img{width:200px;height:140px;object-fit:cover;border-radius:12px;border:1px solid rgba(255,255,255,0.15)}
+body{
+  min-height:100vh;
+  display:grid;
+  place-items:center;
+  background:url('https://images.unsplash.com/photo-1655725767481-9340a604136b?w=1920') center/cover fixed #0a0a0a;
+  color:#fff;
+  font-family:-apple-system,BlinkMacSystemFont
+}
+.card{
+  padding:3rem 4rem;
+  background:rgba(20,20,20,0.35);
+  backdrop-filter:blur(24px);
+  border:1px solid rgba(255,255,255,0.15);
+  border-radius:24px;
+  text-align:center
+}
+h1{
+  font-size:2.2rem;
+  font-weight:600;
+  letter-spacing:-0.03em;
+  margin-bottom:0.5rem
+}
+.en{
+  font-size:1rem;
+  opacity:0.7;
+  margin-bottom:2rem;
+  display:block
+}
+.btn{
+  display:inline-block;
+  padding:0.9rem 2.2rem;
+  background:rgba(255,255,255,0.12);
+  border:1px solid rgba(255,255,255,0.2);
+  border-radius:12px;
+  color:#fff;
+  text-decoration:none;
+  font-size:1rem;
+  transition:transform 0.3s,background 0.3s
+}
+.btn:hover{
+  transform:scale(1.05);
+  background:rgba(255,255,255,0.2)
+}
 </style>
 </head>
 <body>
 <div class="card">
-<h1>欢迎来到我的网站Welcome to my website</h1>
-<div class="btn" onclick="document.querySelector('.gallery').style.display='flex'">进入查看照片</div>
-<div class="gallery">
-< img src="https://images.unsplash.com/photo-1506749405761-8d4aa110c032?w=400">
-< img src="https://images.unsplash.com/photo-1519681393725-343a4439230f?w=400">
-< img src="https://images.unsplash.com/photo-1533158326358-30046a80b183?w=400">
-</div>
+  <h1>欢迎来到我的网站<span class="en">Welcome to my website</span></h1>
+  <a href=" " class="btn">进入查看照片</a >
 </div>
 </body>
 </html>
