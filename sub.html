@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>我的照片</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  min-height:100vh;
+  padding:30px;
+  background:url('https://images.unsplash.com/photo-1655725767481-9340a604136b?w=1920') center/cover fixed #0a0a0a;
+  color:#fff;
+  font-family:-apple-system,BlinkMacSystemFont
+}
+.container{
+  max-width:900px;
+  margin:0 auto;
+  text-align:center
+}
+h2{margin-bottom:2rem}
+.photo-grid{
+  display:flex;
+  flex-wrap:wrap;
+  gap:1rem;
+  justify-content:center;
+  margin-bottom:2rem
+}
+.photo-grid img{
+  width:220px;
+  height:160px;
+  object-fit:cover;
+  border-radius:12px;
+  border:1px solid rgba(255,255,255,0.15)
+}
+.back-btn{
+  display:inline-block;
+  padding:0.7rem 1.8rem;
+  background:rgba(255,255,255,0.12);
+  border:1px solid rgba(255,255,255,0.2);
+  border-radius:12px;
+  color:#fff;
+  text-decoration:none
+}
+.back-btn:hover{background:rgba(255,255,255,0.2)}
+</style>
+</head>
+<body>
+<div class="container">
+  <h2>我的照片</h2>
+  <div class="photo-grid">
+    < img src="https://images.unsplash.com/photo-1506749405761-8d4aa110c032?w=400">
+    < img src="https://images.unsplash.com/photo-1519681393725-343a4439230f?w=400">
+    < img src="https://images.unsplash.com/photo-1533158326358-30046a80b183?w=400">
+  </div>
+  <a href=" " class="back-btn">返回首页</a >
+</div>
+</body>
+</html>
